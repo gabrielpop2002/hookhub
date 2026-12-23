@@ -7,6 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 - `npm run dev` — dev server at http://localhost:3000 (Turbopack)
+- `npm run dev:https` — same server at https://localhost:3000, using a local `mkcert` certificate in `certificates/` (gitignored)
 - `npm run build` — production build (also the main type-check, since `tsc` is `noEmit`)
 - `npm run start` — serve the production build
 - `npm run lint` — ESLint (flat config, `eslint-config-next` core-web-vitals + typescript)
